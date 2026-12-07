@@ -51,3 +51,12 @@ If you looking for my mods or projects you can find list down below.
 - **[Bot for Telegram channel](https://github.com/stakanyash/telegram_stakan_bot)** - used in my **[Telegram channel](https://t.me/stakanyasher)** until June 2025
 - **[Flet Calculator](https://github.com/stakanyash/Flet-Calculator)** - simple calculator based on flet for Windows and Android. Not updated since October 2024.
 - **[YT Downloader](https://github.com/stakanyash/ytdownloader)** - desktop app (PyQt5 + yt-dlp) for downloading YT videos with queues, cookies, and ISP bypass.
+
+---
+<div align="center">
+
+### Other projects:
+
+</div>
+
+- **[stakanyash.ru](https://github.com/stakanyash/stakanyash_ru)** - personal website with a custom CMS for showcasing projects, hosting direct downloads, and publishing long-form articles. The website was built with the assistance of AI.
